@@ -1,0 +1,20 @@
+{
+  "name": "bert_score",
+  "package": "bert-score",
+  "version": "1.0.0",
+  "title": "مكتبة bert_score — مكتبة bert_score للغة APL للغة APL",
+  "description": "مكتبة bert_score للغة APL. كلمات عربية للغة APL تلف حزمة bert_score.",
+  "entry": "bert_score_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bert-score"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bert_score"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bert_score"
+}
